@@ -71,6 +71,12 @@ O sistema coleta dados ambientais e exibe no LCD o status de cada parâmetro.
 Quando detecta condições de alerta ou críticas, aciona os LEDs correspondentes e o buzzer.  
 Todos os eventos são registrados na EEPROM com data e hora para consulta posterior.
 
+Quando em estado "ótimo", o buzzer não apita;
+Quando em estado de "alerta", o buzzer apita por três segundos e para por dois, assim repetindo;
+Quando em estado "crítico", o buzzer apitará sem cessar;
+
+Ao ligar o monitor, o sistema pedirá uma senha para iniciar seus serviços, e para colocar essa senha, deve-se arrastar o joystick 4 vezes para baixo. Após isso, o lcd te mostrará os dados de humidade, luminosidade e temperatura (baixo e cima no joystick no formato carrossel), ao levar o joystick à esquerda, ele lhe mostrará os logs salvos. Mas, se decidir arrastar para a direita, você acessará o Menu, com opções de troca de liguagem, troca de Celsius p/ Farenheint, apagamento total de logs e reínicio manual do sistema!
+
 ---
 
 ## 🧾 Código-Fonte
